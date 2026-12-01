@@ -1,0 +1,33 @@
+label{
+    color:blue;
+    font: size 20px;
+    font-weight:boldS;
+
+    width:150px;
+}
+nav{
+    background-color:#002746;
+    color:white;
+    gap:30px;
+    padding:16px;
+    font-size:27;
+}
+body{
+    background-color:lightblue;
+    font-family:'Times new roman',Times,Serif;
+}
+#submi{
+    background-color:rgb(65,140,231);
+    color:white;
+
+}
+#rese{
+    background-color:gray;
+    color:white;
+}
+h1{
+    background-color:yellow;
+    color:black;
+    padding:30px;
+}
+
